@@ -3,105 +3,173 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TrailMate - Weekend Treks</title>
+  <title>Album</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <a href="#home" class="logo">TrailMate</a>
-    <button id="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav id="menu">
-      <a href="#why">Why us</a>
-      <a href="#treks">Treks</a>
-      <a href="#join">Join</a>
-    </nav>
+  <header id="top">
+    <!-- hidden part, opens with the menu button -->
+    <div id="menu">
+      <div class="container menu-inner">
+        <div class="about">
+          <h2>About</h2>
+          <p>A simple photo album page. Scroll down to see all the photos.</p>
+        </div>
+        <nav>
+          <h2>Links</h2>
+          <a href="#hero">Home</a>
+          <a href="#album">Photos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="logo">Album</a>
+        <button id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
   </header>
 
   <main>
-    <!-- hero -->
-    <section class="hero" id="home">
-      <div class="hero-text">
-        <h1>Your weekend needs a mountain</h1>
-        <p>Find easy treks near you, go with a small group and be back home by Sunday night.</p>
-        <a href="#treks" class="btn">See treks</a>
-      </div>
-      <img src="images/hero.svg" alt="Green mountains with the sun behind them">
-    </section>
-
-    <!-- features -->
-    <section class="why" id="why">
-      <h2>Why TrailMate?</h2>
-      <div class="features">
-        <div class="feature">
-          <h3>Small groups</h3>
-          <p>Maximum 12 people on a trek, so nobody gets left behind.</p>
-        </div>
-        <div class="feature">
-          <h3>Beginner friendly</h3>
-          <p>Every trek has a difficulty level so you know what to expect.</p>
-        </div>
-        <div class="feature">
-          <h3>Low cost</h3>
-          <p>Travel and food are included in the price. No extra charges.</p>
-        </div>
+    <section class="hero" id="hero">
+      <h1>Album example</h1>
+      <p>Something short about this album. All the photos from the trip are kept here in one place.</p>
+      <div class="hero-btns">
+        <a href="#album" class="btn blue">See photos</a>
+        <a href="#footer" class="btn grey">Go to end</a>
       </div>
     </section>
 
-    <!-- treks -->
-    <section id="treks">
-      <h2>Popular treks</h2>
-      <div class="cards">
+    <section class="album" id="album">
+      <div class="container grid">
         <article class="card">
-          <img src="images/sunrise.svg" alt="Sunrise over a hill">
+          <div class="thumb" role="img" aria-label="Beach photo placeholder">Beach</div>
           <div class="card-body">
-            <h3>Sunrise Hill</h3>
-            <p>Easy &middot; 5 km &middot; 1 day</p>
-            <strong>&#8377;799</strong>
+            <p>Sunny day at the beach with friends.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
           </div>
         </article>
         <article class="card">
-          <img src="images/forest.svg" alt="Pine trees in a forest">
+          <div class="thumb" role="img" aria-label="Mountains photo placeholder">Mountains</div>
           <div class="card-body">
-            <h3>Pine Forest Walk</h3>
-            <p>Easy &middot; 8 km &middot; 1 day</p>
-            <strong>&#8377;999</strong>
+            <p>We walked for 3 hours to get this view.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
           </div>
         </article>
         <article class="card">
-          <img src="images/lake.svg" alt="Lake in front of mountains">
+          <div class="thumb" role="img" aria-label="City photo placeholder">City</div>
           <div class="card-body">
-            <h3>Blue Lake</h3>
-            <p>Medium &middot; 12 km &middot; 2 days</p>
-            <strong>&#8377;1,899</strong>
+            <p>The city looks better at night.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
           </div>
         </article>
         <article class="card">
-          <img src="images/night.svg" alt="Tent under the night sky">
+          <div class="thumb" role="img" aria-label="Forest photo placeholder">Forest</div>
           <div class="card-body">
-            <h3>Night Camp</h3>
-            <p>Medium &middot; 6 km &middot; 2 days</p>
-            <strong>&#8377;1,499</strong>
+            <p>Quiet place, only birds and trees.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" role="img" aria-label="Lake photo placeholder">Lake</div>
+          <div class="card-body">
+            <p>Early morning by the lake.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" role="img" aria-label="Desert photo placeholder">Desert</div>
+          <div class="card-body">
+            <p>Too much sand but worth it.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" role="img" aria-label="Village photo placeholder">Village</div>
+          <div class="card-body">
+            <p>Small village we found on the way.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" role="img" aria-label="River photo placeholder">River</div>
+          <div class="card-body">
+            <p>The water was really cold.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" role="img" aria-label="Sunset photo placeholder">Sunset</div>
+          <div class="card-body">
+            <p>Last photo of the trip.</p>
+            <div class="card-bottom">
+              <div class="card-btns">
+                <button type="button">View</button>
+                <button type="button">Edit</button>
+              </div>
+              <small>9 mins</small>
+            </div>
           </div>
         </article>
       </div>
-    </section>
-
-    <!-- join form (no backend yet) -->
-    <section class="join" id="join">
-      <h2>Get new treks by email</h2>
-      <form id="join-form">
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="you@example.com" required>
-        <button type="submit" class="btn">Join</button>
-      </form>
-      <p id="msg" role="status"></p>
     </section>
   </main>
 
-  <footer>
-    <p>TrailMate - made for Week 2 task</p>
-    <a href="#home">Back to top</a>
+  <footer id="footer">
+    <div class="container footer-inner">
+      <p>Week 2 task - clone of the Bootstrap Album example</p>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
