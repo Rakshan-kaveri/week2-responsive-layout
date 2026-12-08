@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrailMate - Weekend Treks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">TrailMate</a>
+    <button id="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu">
+      <a href="#why">Why us</a>
+      <a href="#treks">Treks</a>
+      <a href="#join">Join</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Your weekend needs a mountain</h1>
+        <p>Find easy treks near you, go with a small group and be back home by Sunday night.</p>
+        <a href="#treks" class="btn">See treks</a>
+      </div>
+      <img src="images/hero.svg" alt="Green mountains with the sun behind them">
+    </section>
+
+    <!-- features -->
+    <section class="why" id="why">
+      <h2>Why TrailMate?</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Small groups</h3>
+          <p>Maximum 12 people on a trek, so nobody gets left behind.</p>
+        </div>
+        <div class="feature">
+          <h3>Beginner friendly</h3>
+          <p>Every trek has a difficulty level so you know what to expect.</p>
+        </div>
+        <div class="feature">
+          <h3>Low cost</h3>
+          <p>Travel and food are included in the price. No extra charges.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- treks -->
+    <section id="treks">
+      <h2>Popular treks</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/sunrise.svg" alt="Sunrise over a hill">
+          <div class="card-body">
+            <h3>Sunrise Hill</h3>
+            <p>Easy &middot; 5 km &middot; 1 day</p>
+            <strong>&#8377;799</strong>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/forest.svg" alt="Pine trees in a forest">
+          <div class="card-body">
+            <h3>Pine Forest Walk</h3>
+            <p>Easy &middot; 8 km &middot; 1 day</p>
+            <strong>&#8377;999</strong>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/lake.svg" alt="Lake in front of mountains">
+          <div class="card-body">
+            <h3>Blue Lake</h3>
+            <p>Medium &middot; 12 km &middot; 2 days</p>
+            <strong>&#8377;1,899</strong>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/night.svg" alt="Tent under the night sky">
+          <div class="card-body">
+            <h3>Night Camp</h3>
+            <p>Medium &middot; 6 km &middot; 2 days</p>
+            <strong>&#8377;1,499</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- join form (no backend yet) -->
+    <section class="join" id="join">
+      <h2>Get new treks by email</h2>
+      <form id="join-form">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+        <button type="submit" class="btn">Join</button>
+      </form>
+      <p id="msg" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>TrailMate - made for Week 2 task</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

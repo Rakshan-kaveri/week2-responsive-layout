@@ -1,0 +1,268 @@
+/* mobile first - base styles are for small screens */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.5;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+section {
+  padding: 40px 20px;
+  scroll-margin-top: 60px; /* so sticky navbar doesnt cover heading */
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2f6b3c;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #23522d;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2f6b3c;
+  text-decoration: none;
+}
+
+#menu-btn {
+  font-size: 24px;
+  padding: 0 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+nav {
+  display: none; /* hidden on mobile till button is clicked */
+  width: 100%;
+  flex-direction: column;
+}
+
+nav.open {
+  display: flex;
+}
+
+nav a {
+  padding: 10px 0;
+  color: #222;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #2f6b3c;
+}
+
+/* hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background: #eef5ea;
+}
+
+.hero h1 {
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin: 16px 0 24px;
+}
+
+.hero img {
+  border-radius: 10px;
+}
+
+/* features */
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* trek cards */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card p {
+  color: #555;
+}
+
+/* join */
+.join {
+  background: #eef5ea;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+label {
+  text-align: left;
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+#msg {
+  margin-top: 12px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+footer a {
+  color: white;
+}
+
+/* tablet */
+@media (min-width: 768px) {
+  #menu-btn {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    gap: 24px;
+  }
+
+  section {
+    padding: 60px 40px;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-text,
+  .hero img {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .features {
+    flex-direction: row;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  input {
+    flex: 1;
+  }
+
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 40px;
+  }
+}
+
+/* laptop */
+@media (min-width: 1100px) {
+  section {
+    padding: 70px 100px;
+  }
+
+  .navbar,
+  footer {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
